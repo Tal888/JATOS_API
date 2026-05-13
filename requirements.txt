@@ -1,0 +1,5 @@
+requests==2.32.3
+python-dotenv==1.0.1
+
+# Optional — only needed if you use the macOS Keychain path for the API key
+# keyring==25.2.1
